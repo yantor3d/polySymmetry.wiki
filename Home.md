@@ -11,8 +11,8 @@ The symmetry table can be used for mirroring and flipping data associated with t
 - [polySymmetryCtx](https://github.com/yantor3d/polySymmetry/wiki/Poly-Symmetry-Tool)
 
 ### Commands
-- polyFlip
-- polyMirror
+- [polyFlip](https://github.com/yantor3d/polySymmetry/wiki/Poly-Flip-Command)
+- [polyMirror](https://github.com/yantor3d/polySymmetry/wiki/Poly-Mirror-Command)
 - [polySymmetry](https://github.com/yantor3d/polySymmetry/wiki/Poly-Symmetry-Command)
 
 ### Nodes
