@@ -8,7 +8,7 @@ The symmetry table can be used for mirroring and flipping data associated with t
 
 ## Plugin Contents
 ### Tools
-- [polySymmetryCtx](Poly-Symmetry-Tool)
+- [polySymmetryCtx](https://github.com/yantor3d/polySymmetry/wiki/Poly-Symmetry-Tool)
 
 ### Commands
 - polyFlip
@@ -16,4 +16,4 @@ The symmetry table can be used for mirroring and flipping data associated with t
 - polySymmetry
 
 ### Nodes
-- polySymmetryData
+- [polySymmetryData](https://github.com/yantor3d/polySymmetry/wiki/Poly-Symmetry-Data)
