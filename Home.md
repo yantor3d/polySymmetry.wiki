@@ -8,18 +8,12 @@ The symmetry table can be used for mirroring and flipping data associated with t
 
 ## Plugin Contents
 ### Tools
-```
-polySymmetryCtx
-```
+- [polySymmetryCtx](Poly-Symmetry-Tool)
 
 ### Commands
-```
-polyFlip
-polyMirror
-polySymmetry
-```
+- polyFlip
+- polyMirror
+- polySymmetry
 
 ### Nodes
-```
-polySymmetryData
-```
+- polySymmetryData
