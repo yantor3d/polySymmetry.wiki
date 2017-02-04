@@ -1,4 +1,4 @@
-# polySymmetryData*
+# polySymmetryData
 By default, the polySymmetry command creates a data node that holds the component symmetry indices.
 
 Attribute Name | Description | Attribute Type 
