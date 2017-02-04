@@ -13,7 +13,7 @@ The symmetry table can be used for mirroring and flipping data associated with t
 ### Commands
 - polyFlip
 - polyMirror
-- polySymmetry
+- [polySymmetry](https://github.com/yantor3d/polySymmetry/wiki/Poly-Symmetry-Command)
 
 ### Nodes
 - [polySymmetryData](https://github.com/yantor3d/polySymmetry/wiki/Poly-Symmetry-Data)
