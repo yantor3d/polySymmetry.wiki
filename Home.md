@@ -14,6 +14,7 @@ The symmetry table can be used for mirroring and flipping data associated with t
 - [polyDeformerWeights](https://github.com/yantor3d/polySymmetry/wiki/Poly-Deformer-Weights-Command)
 - [polyFlip](https://github.com/yantor3d/polySymmetry/wiki/Poly-Flip-Command)
 - [polyMirror](https://github.com/yantor3d/polySymmetry/wiki/Poly-Mirror-Command)
+- [polySkinWeights](https://github.com/yantor3d/polySymmetry/wiki/Poly-Skin-Weights-Command)
 - [polySymmetry](https://github.com/yantor3d/polySymmetry/wiki/Poly-Symmetry-Command)
 
 ### Nodes
