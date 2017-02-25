@@ -68,6 +68,6 @@ polySkinWeights -sourceMesh head_MESH -sourceSkin head_skinCluster -destinationM
 
 ```
 // This command queries the influence symmetry of the selected skinCluster. 
-polySkinWeights -query head_skinCluster;
+polySkinWeights -query -influenceSymmetry head_skinCluster;
 // Result: L_eye:R_eye L_ear:R_rear C_head:C_head
 ```
