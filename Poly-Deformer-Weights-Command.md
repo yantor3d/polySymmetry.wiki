@@ -16,6 +16,9 @@ polyDeformerWeights is undoable, **NOT queryable**, and **NOT editable**.
 
 Command to copy, mirror, or flip the deformer weights. The command can be used to copy weights from one mesh to another or to modify weights on the same mesh.
 
+## Known Issues
+This command is not compatible with deltaMush and shrinkWrap nodes. They are not compatible with the API class used to set weights on deformers.
+
 **Long name (short name)** | Argument types | Properties
 :-------------------------- | :-------------- | :----------
 **destinationDeformer(dd)** | *string* | [C]
