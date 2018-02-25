@@ -21,7 +21,7 @@ In query mode, return type is based on queried flag(s) and the node argument.
 **Long name (short name)** | Argument types | Properties
 :-------------------------- | :-------------- | :----------
 **constructionHistory (ch)** | *boolean* | [C]
-    If true, bake the symmetry table to a node and return the node. Otherwise, encode the symmetry table as a JSON object and return it. Default: true. | |
+If true, bake the symmetry table to a node and return the node. Otherwise, encode the symmetry table as a JSON object and return it. Default: true. | |
 **exists (ex)** | *boolean* | [Q]
 Return true if a polySymmetryData node exists for the selected mesh.  | |
 **leftSideVertex (lsv)** | *component* | [C]
